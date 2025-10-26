@@ -1,0 +1,574 @@
+﻿<!doctype html>
+<html lang='vi'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Đề cương GDQP</title>
+<style>
+body{font-family:Arial,Helvetica,sans-serif;margin:20px;background:#f7f7f7}
+.container{max-width:900px;margin:auto;background:#fff;padding:20px;border-radius:8px;box-shadow:0 4px 20px rgba(0,0,0,0.08)}
+h1{margin-top:0;text-align:center}
+.q{margin:14px 0;padding:12px;border-radius:6px;background:#fcfcff;border:1px solid #eee}
+.options label{display:block;margin:6px 0;padding:8px;border-radius:6px;cursor:pointer}
+.options input{margin-right:8px}
+.correct{background:#e6ffec;border:1px solid #9ef0a6}
+.wrong{background:#ffecec;border:1px solid #f08b8b}
+#result{padding:12px;margin-top:12px;border-radius:6px;text-align:center;font-weight:bold}
+.btn{display:inline-block;padding:10px 14px;border-radius:6px;background:#0b75d1;color:#fff;text-decoration:none;border:none;cursor:pointer;margin-right:6px}
+.small{font-size:90%;color:#555;text-align:center}
+.footer{margin-top:16px;font-size:90%;color:#666;text-align:center}
+</style>
+</head>
+<body>
+<div class='container'>
+<h1>ĐỀ CƯƠNG GDQP</h1>
+<p class='small'>Làm bài rồi nhấn <strong>Chấm điểm</strong>. Đáp án đúng hiện màu xanh, sai màu đỏ.</p>
+
+<form id='quiz'>
+<div class='q' id='q1'>
+<div><strong>Câu 1.</strong> Nội dung nào sau đây không phản ánh đúng trách nhiệm của công dân trong thực hiện nghĩa vụ quân sự</div>
+<div class='options'>
+<label id='q1_label_A'><input type='radio' name='q1' value='A'> <strong>A.</strong> Ngăn chặn các hành vi vi phạm quy định về đăng kí nghĩa vụ quân sự.</label>
+<label id='q1_label_B'><input type='radio' name='q1' value='B'> <strong>B.</strong> Có mặt đúng thời gian quy định trong giấy gọi khám, kiểm tra sức khỏe.</label>
+<label id='q1_label_C'><input type='radio' name='q1' value='C'> <strong>C.</strong> Làm sai lệch kết quả phân loại sức khỏe nhằm trốn tránh nghĩa vụ quân sự.</label>
+<label id='q1_label_D'><input type='radio' name='q1' value='D'> <strong>D.</strong> Chấp hành quy định của pháp luật về đăng kí và thực hiện nghĩa vụ quân sự.</label>
+<input type='hidden' id='q1_correct' value='C'>
+</div></div>
+<div class='q' id='q2'>
+<div><strong>Câu 2.</strong> Vùng nội thủy là vùng nước.... ?</div>
+<div class='options'>
+<label id='q2_label_A'><input type='radio' name='q2' value='A'> <strong>A.</strong> Nằm ngoài đường cơ sở</label>
+<label id='q2_label_B'><input type='radio' name='q2' value='B'> <strong>B.</strong> Nằm trong đường cơ sở.</label>
+<label id='q2_label_C'><input type='radio' name='q2' value='C'> <strong>C.</strong> Nằm trong vùng đặc quyền kinh tế</label>
+<label id='q2_label_D'><input type='radio' name='q2' value='D'> <strong>D.</strong> Nằm ngoài vùng lãnh hải</label>
+<input type='hidden' id='q2_correct' value='C'>
+</div></div>
+<div class='q' id='q3'>
+<div><strong>Câu 3.</strong> Hằng năm, công dân thuộc diện gọi nhập ngũ được gọi khám sức khoẻ trong khoảng thời gian nào ?</div>
+<div class='options'>
+<label id='q3_label_A'><input type='radio' name='q3' value='A'> <strong>A.</strong> Từ ngày 01 tháng 12 đến hết ngày 31 tháng 12.</label>
+<label id='q3_label_B'><input type='radio' name='q3' value='B'> <strong>B.</strong> Từ ngày 01 tháng 11 đến hết ngày 31 tháng 12.</label>
+<label id='q3_label_C'><input type='radio' name='q3' value='C'> <strong>C.</strong> Từ ngày 01 tháng 10 đến hết ngày 30 tháng 11.</label>
+<label id='q3_label_D'><input type='radio' name='q3' value='D'> <strong>D.</strong> Từ ngày 01 tháng 11 đến hết ngày 30 tháng 11.</label>
+<input type='hidden' id='q3_correct' value='A'>
+</div></div>
+<div class='q' id='q4'>
+<div><strong>Câu 4.</strong> Công dân nam được gọi nhập ngũ khi đủ bao nhiêu tuổi?</div>
+<div class='options'>
+<label id='q4_label_A'><input type='radio' name='q4' value='A'> <strong>A.</strong> 17 tuổi.</label>
+<label id='q4_label_B'><input type='radio' name='q4' value='B'> <strong>B.</strong> Đủ 18 tuổi.</label>
+<label id='q4_label_C'><input type='radio' name='q4' value='C'> <strong>C.</strong> 18 tuổi.</label>
+<label id='q4_label_D'><input type='radio' name='q4' value='D'> <strong>D.</strong> đủ 17 tuổi.</label>
+<input type='hidden' id='q4_correct' value='B'>
+</div></div>
+<div class='q' id='q5'>
+<div><strong>Câu 5.</strong> Hằng năm, Chỉ huy trưởng Ban chỉ huy quân sự cấp huyện( cũ) ra lệnh gọi công dân đăng kí nghĩa vụ quân sự lần đầu vào?</div>
+<div class='options'>
+<label id='q5_label_A'><input type='radio' name='q5' value='A'> <strong>A.</strong> Tháng Ba.</label>
+<label id='q5_label_B'><input type='radio' name='q5' value='B'> <strong>B.</strong> Tháng Năm.</label>
+<label id='q5_label_C'><input type='radio' name='q5' value='C'> <strong>C.</strong> Tháng Tư.</label>
+<label id='q5_label_D'><input type='radio' name='q5' value='D'> <strong>D.</strong> Tháng Hai.</label>
+<input type='hidden' id='q5_correct' value='C'>
+</div></div>
+<div class='q' id='q6'>
+<div><strong>Câu 6.</strong> Việc sơ tuyển về chiều cao, cân nặng, hình thể của công dân là đối tượng tuyển chọn thực hiện nghĩa vụ tham gia Công an nhân dân được tổ chức bởi ?</div>
+<div class='options'>
+<label id='q6_label_A'><input type='radio' name='q6' value='A'> <strong>A.</strong> Trạm y tế xã.</label>
+<label id='q6_label_B'><input type='radio' name='q6' value='B'> <strong>B.</strong> Công an cấp huyện( cũ)</label>
+<label id='q6_label_C'><input type='radio' name='q6' value='C'> <strong>C.</strong> Công an cấp xã.</label>
+<label id='q6_label_D'><input type='radio' name='q6' value='D'> <strong>D.</strong> Trung tâm y tế huyện có phòng khám đa khoa.</label>
+<input type='hidden' id='q6_correct' value='B'>
+</div></div>
+<div class='q' id='q7'>
+<div><strong>Câu 7.</strong> Cách thức hoạt động nào sau đây không phải là cách thức hoạt động phổ biến của tội phạm?</div>
+<div class='options'>
+<label id='q7_label_A'><input type='radio' name='q7' value='A'> <strong>A.</strong> Lưu động trên phạm vi một hoặc nhiều tỉnh, thành phố</label>
+<label id='q7_label_B'><input type='radio' name='q7' value='B'> <strong>B.</strong> Hoạt động công khai, cho nhiều người biết, không giấu giếm</label>
+<label id='q7_label_C'><input type='radio' name='q7' value='C'> <strong>C.</strong> Câu kết thành các băng nhóm, tổ chức. Sử dụng công nghệ cao</label>
+<label id='q7_label_D'><input type='radio' name='q7' value='D'> <strong>D.</strong> Sử dụng thủ đoạn giả mạo, giả danh, gian dối. Sử dụng vũ khí, công cụ, phương tiện</label>
+<input type='hidden' id='q7_correct' value='B'>
+</div></div>
+<div class='q' id='q8'>
+<div><strong>Câu 8.</strong> Hành vi nào sau đây là tệ nạn mê tín dị đoan?</div>
+<div class='options'>
+<label id='q8_label_A'><input type='radio' name='q8' value='A'> <strong>A.</strong> Bói toán</label>
+<label id='q8_label_B'><input type='radio' name='q8' value='B'> <strong>B.</strong> Cúng ông Công ông Táo</label>
+<label id='q8_label_C'><input type='radio' name='q8' value='C'> <strong>C.</strong> Tổ chức hội làng</label>
+<label id='q8_label_D'><input type='radio' name='q8' value='D'> <strong>D.</strong> Cúng giỗ tổ tiên</label>
+<input type='hidden' id='q8_correct' value='A'>
+</div></div>
+<div class='q' id='q9'>
+<div><strong>Câu 9.</strong> Tệ nạn mại dâm là ?</div>
+<div class='options'>
+<label id='q9_label_A'><input type='radio' name='q9' value='A'> <strong>A.</strong> các hành vi mua dâm, bán dâm, chứa mại dâm và môi giới mại dâm.</label>
+<label id='q9_label_B'><input type='radio' name='q9' value='B'> <strong>B.</strong> các hành vi mua dâm, bán dâm và các hành vi khác liên động mại dâm theo quy định của pháp luật.</label>
+<label id='q9_label_C'><input type='radio' name='q9' value='C'> <strong>C.</strong> Các hành vi mua dâm, bán dâm, chứa mại dâm, môi giới mại dâm và cưỡng bức mại dâm.</label>
+<label id='q9_label_D'><input type='radio' name='q9' value='D'> <strong>D.</strong> Các hành vi mua dâm, bán dâm và các hành vi khác có liên quan đến mua dâm, bán dâm.</label>
+<input type='hidden' id='q9_correct' value='D'>
+</div></div>
+<div class='q' id='q10'>
+<div><strong>Câu 10.</strong> Câu 10. Trong bảo vệ môi trường, pháp luật Việt Nam nghiêm cấm thực hiện hành vi nào sau đây?</div>
+<div class='options'>
+<label id='q10_label_A'><input type='radio' name='q10' value='A'> <strong>A.</strong> Xả nước thải, khí thải chưa được xử lí kĩ thuật ra môi trường</label>
+<label id='q10_label_B'><input type='radio' name='q10' value='B'> <strong>B.</strong> Chôn, lấp, đổ chất thải rắn, chất thải nguy hại đúng quy định.</label>
+<label id='q10_label_C'><input type='radio' name='q10' value='C'> <strong>C.</strong> Khai thác và sử dụng tiết kiệm, hiệu quả các nguồn tài nguyên.</label>
+<label id='q10_label_D'><input type='radio' name='q10' value='D'> <strong>D.</strong> Phát hiện và tố giác các vi phạm pháp luật về bảo vệ môi trường.</label>
+<input type='hidden' id='q10_correct' value='A'>
+</div></div>
+<div class='q' id='q11'>
+<div><strong>Câu 11.</strong> Câu 11. Nội dung nào sau đây không phản ánh đúng trách nhiệm của học sinh trong việc bảo vệ môi trường?</div>
+<div class='options'>
+<label id='q11_label_A'><input type='radio' name='q11' value='A'> <strong>A.</strong> Tích cực tham gia vào các hoạt động bảo vệ môi trường.</label>
+<label id='q11_label_B'><input type='radio' name='q11' value='B'> <strong>B.</strong> Vận động người thân thực hiện các biện pháp bảo vệ môi trường.</label>
+<label id='q11_label_C'><input type='radio' name='q11' value='C'> <strong>C.</strong> Sử dụng tiết kiệm, hiệu quả các nguồn tài nguyên (đất, nước, năng lượng,…).</label>
+<label id='q11_label_D'><input type='radio' name='q11' value='D'> <strong>D.</strong> Ban hành các chủ trương, chính sách, văn bản pháp luật về bảo vệ môi trường.</label>
+<input type='hidden' id='q11_correct' value='D'>
+</div></div>
+<div class='q' id='q12'>
+<div><strong>Câu 12.</strong> Câu 12. Để bảo vệ môi trường nước, chúng ta không nên thực hiện hành động nào sau đây?</div>
+<div class='options'>
+<label id='q12_label_A'><input type='radio' name='q12' value='A'> <strong>A.</strong> Kiểm soát các nguồn chất thải vào môi trường nước.</label>
+<label id='q12_label_B'><input type='radio' name='q12' value='B'> <strong>B.</strong> Xả nước thải chưa qua xử lí kĩ thuật ra sông, biển.</label>
+<label id='q12_label_C'><input type='radio' name='q12' value='C'> <strong>C.</strong> Nâng cao ý thức trách nhiệm của cộng đồng dân cư.</label>
+<label id='q12_label_D'><input type='radio' name='q12' value='D'> <strong>D.</strong> Cải tạo và phục hồi môi trường nước bị ô nhiễm.</label>
+<input type='hidden' id='q12_correct' value='B'>
+</div></div>
+<div class='q' id='q13'>
+<div><strong>Câu 13.</strong> Câu 13. Công ước của Liên hợp quốc về Luật Biển năm 1982 bao gồm</div>
+<div class='options'>
+<label id='q13_label_A'><input type='radio' name='q13' value='A'> <strong>A.</strong> 320 điều và 9 phụ lục.</label>
+<label id='q13_label_B'><input type='radio' name='q13' value='B'> <strong>B.</strong> 7 chương với 55 điều.</label>
+<label id='q13_label_C'><input type='radio' name='q13' value='C'> <strong>C.</strong> 9 chương với 62 điều.</label>
+<label id='q13_label_D'><input type='radio' name='q13' value='D'> <strong>D.</strong> 36 điều và 8 phụ lục.</label>
+<input type='hidden' id='q13_correct' value='A'>
+</div></div>
+<div class='q' id='q14'>
+<div><strong>Câu 14.</strong> Câu 14. Trong dịp Tết Nguyên đán, P rủ mấy bạn đến nhà đánh tú lơ khơ ăn tiền. Nếu nhận được lời mời của P, em nên lựa chọn cách ứng xử nào sau đây?</div>
+<div class='options'>
+<label id='q14_label_A'><input type='radio' name='q14' value='A'> <strong>A.</strong> Từ chối và khuyên P không nên thực hiện hành vi đó.</label>
+<label id='q14_label_B'><input type='radio' name='q14' value='B'> <strong>B.</strong> Đồng ý và rủ thêm các bạn khác cùng tham gia cho vui.</label>
+<label id='q14_label_C'><input type='radio' name='q14' value='C'> <strong>C.</strong> Lập tức đồng ý đến nhà P chơi đánh bài ăn tiền.</label>
+<label id='q14_label_D'><input type='radio' name='q14' value='D'> <strong>D.</strong> Từ chối nhưng vẫn đến nhà P để xem các bạn chơi.</label>
+<input type='hidden' id='q14_correct' value='A'>
+</div></div>
+<div class='q' id='q15'>
+<div><strong>Câu 15.</strong> Câu 15. Nội dung nào sau đây phản ánh đúng mục tiêu của Đảng về Chiến lược bảo vệ Tổ quốc Việt Nam xã hội chủ nghĩa trong tình hình mới?</div>
+<div class='options'>
+<label id='q15_label_A'><input type='radio' name='q15' value='A'> <strong>A.</strong> Phát huy cao nhất sức mạnh của dân tộc kết hợp với sức mạnh của thời đại.</label>
+<label id='q15_label_B'><input type='radio' name='q15' value='B'> <strong>B.</strong> Bảo vệ vững chắc độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ của Tổ quốc.</label>
+<label id='q15_label_C'><input type='radio' name='q15' value='C'> <strong>C.</strong> Quán triệt đường lối độc lập, tự chủ; đồng thời chủ động tích cực hội nhập quốc tế.</label>
+<label id='q15_label_D'><input type='radio' name='q15' value='D'> <strong>D.</strong> Luôn nhất quán và kiên định mục tiêu độc lập dân tộc gắn liền với chủ nghĩa xã hội.</label>
+<input type='hidden' id='q15_correct' value='B'>
+</div></div>
+<div class='q' id='q16'>
+<div><strong>Câu 16.</strong> Câu 16. “Mặt thẳng đứng từ biên giới quốc gia trên đất liền và biên giới quốc gia trên biển xuống lòng đất” - đó là nội dung của khái niệm nào sau đây?</div>
+<div class='options'>
+<label id='q16_label_A'><input type='radio' name='q16' value='A'> <strong>A.</strong> Biên giới quốc gia trên biển.</label>
+<label id='q16_label_B'><input type='radio' name='q16' value='B'> <strong>B.</strong> Biên giới quốc gia trên không.</label>
+<label id='q16_label_C'><input type='radio' name='q16' value='C'> <strong>C.</strong> Biên giới quốc gia trên đất liền.</label>
+<label id='q16_label_D'><input type='radio' name='q16' value='D'> <strong>D.</strong> Biên giới quốc gia trong lòng đất.</label>
+<input type='hidden' id='q16_correct' value='D'>
+</div></div>
+<div class='q' id='q17'>
+<div><strong>Câu 17.</strong> Hành vi nào dưới đây bị nghiêm cấm trong bảo vệ biên giới quốc gia của Việt Nam?</div>
+<div class='options'>
+<label id='q17_label_A'><input type='radio' name='q17' value='A'> <strong>A.</strong> Phá hoại an ninh</label>
+<label id='q17_label_B'><input type='radio' name='q17' value='B'> <strong>B.</strong> Bảo vệ môi trường, tài nguyên thiên nhiên và lợi ích quốc gia.</label>
+<label id='q17_label_C'><input type='radio' name='q17' value='C'> <strong>C.</strong> Vận chuyển qua biên giới hàng hóa mà nhà nước không cấm.</label>
+<label id='q17_label_D'><input type='radio' name='q17' value='D'> <strong>D.</strong> Tố giác những hành vi gây hư hại, làm xê dịch mốc quốc giới.</label>
+<input type='hidden' id='q17_correct' value='A'>
+</div></div>
+<div class='q' id='q18'>
+<div><strong>Câu 18.</strong> Luật Biển Việt Nam năm 2012 bao gồm</div>
+<div class='options'>
+<label id='q18_label_A'><input type='radio' name='q18' value='A'> <strong>A.</strong> 320 điều và 9 phụ lục.</label>
+<label id='q18_label_B'><input type='radio' name='q18' value='B'> <strong>B.</strong> 7 chương với 55 điều.</label>
+<label id='q18_label_C'><input type='radio' name='q18' value='C'> <strong>C.</strong> 9 chương với 62 điều.</label>
+<label id='q18_label_D'><input type='radio' name='q18' value='D'> <strong>D.</strong> 36 điều và 8 phụ lục.</label>
+<input type='hidden' id='q18_correct' value='B'>
+</div></div>
+<div class='q' id='q19'>
+<div><strong>Câu 19.</strong> Hành vi gian dối làm sai lệch kết quả phân loại sức khỏe của mình nhằm trốn tránh nghĩa vụ quân sự sẽ bị xử phạt bằng hình thức nào sau đây?</div>
+<div class='options'>
+<label id='q19_label_A'><input type='radio' name='q19' value='A'> <strong>A.</strong> Cải tạo không giam giữ.</label>
+<label id='q19_label_B'><input type='radio' name='q19' value='B'> <strong>B.</strong> Tù không thời hạn.</label>
+<label id='q19_label_C'><input type='radio' name='q19' value='C'> <strong>C.</strong> Tù có thời hạn.</label>
+<label id='q19_label_D'><input type='radio' name='q19' value='D'> <strong>D.</strong> Phạt tiền.</label>
+<input type='hidden' id='q19_correct' value='D'>
+</div></div>
+<div class='q' id='q20'>
+<div><strong>Câu 20.</strong> Câu 20. Người nào có chức trách quyết định về:độ tuổi tuyển chọn và ngành nghề cần thiết để tuyển chọn công dân nữ thực hiện nghĩa vụ tham gia Công an nhân dân?</div>
+<div class='options'>
+<label id='q20_label_A'><input type='radio' name='q20' value='A'> <strong>A.</strong> Bộ trưởng Bộ Quốc phòng.</label>
+<label id='q20_label_B'><input type='radio' name='q20' value='B'> <strong>B.</strong> Bộ trưởng Bộ Công an.</label>
+<label id='q20_label_C'><input type='radio' name='q20' value='C'> <strong>C.</strong> Thủ tướng Chính phủ.</label>
+<label id='q20_label_D'><input type='radio' name='q20' value='D'> <strong>D.</strong> Chủ tịch nước.</label>
+<input type='hidden' id='q20_correct' value='A'>
+</div></div>
+<div class='q' id='q21'>
+<div><strong>Câu 21.</strong> Vùng biển tiếp liền và nằm ngoài lãnh hải Việt Nam, hợp với lãnh hải thành một vùng biển có chiều rộng 200 hải lí tính từ đường cơ sở, được gọi là</div>
+<div class='options'>
+<label id='q21_label_A'><input type='radio' name='q21' value='A'> <strong>A.</strong> nội thủy.</label>
+<label id='q21_label_B'><input type='radio' name='q21' value='B'> <strong>B.</strong> vùng tiếp giáp lãnh hải	.</label>
+<label id='q21_label_C'><input type='radio' name='q21' value='C'> <strong>C.</strong> vùng đặc quyền kinh tế.</label>
+<label id='q21_label_D'><input type='radio' name='q21' value='D'> <strong>D.</strong> thềm lục địa.</label>
+<input type='hidden' id='q21_correct' value='C'>
+</div></div>
+<div class='q' id='q22'>
+<div><strong>Câu 22.</strong> Câu22: Ranh giới ngoài thềm lục địa cách đường cơ sở không quá</div>
+<div class='options'>
+<label id='q22_label_A'><input type='radio' name='q22' value='A'> <strong>A.</strong> 350 hải lí.</label>
+<label id='q22_label_B'><input type='radio' name='q22' value='B'> <strong>B.</strong> 200 hải lí.</label>
+<label id='q22_label_C'><input type='radio' name='q22' value='C'> <strong>C.</strong> 12 hải lí.</label>
+<label id='q22_label_D'><input type='radio' name='q22' value='D'> <strong>D.</strong> 10 hải lí.</label>
+<input type='hidden' id='q22_correct' value='A'>
+</div></div>
+<div class='q' id='q23'>
+<div><strong>Câu 23.</strong> Nguyên nhân chủ yếu gây ô nhiễm môi trường, suy thoái môi trường hay xảy ra sự cố môi trường là do</div>
+<div class='options'>
+<label id='q23_label_A'><input type='radio' name='q23' value='A'> <strong>A.</strong> bão, lũ lụt,…</label>
+<label id='q23_label_B'><input type='radio' name='q23' value='B'> <strong>B.</strong> núi lửa phun trào	.</label>
+<label id='q23_label_C'><input type='radio' name='q23' value='C'> <strong>C.</strong> các nguyên nhân từ tự nhiên.</label>
+<label id='q23_label_D'><input type='radio' name='q23' value='D'> <strong>D.</strong> các hoạt động của con người.</label>
+<input type='hidden' id='q23_correct' value='D'>
+</div></div>
+<div class='q' id='q24'>
+<div><strong>Câu 24.</strong> Nội dung nào sau đây không phản ánh đúng quan điểm chỉ đạo của Đảng về Chiến lược bảo vệ Tổ quốc Việt Nam xã hội chủ nghĩa trong tình hình mới?</div>
+<div class='options'>
+<label id='q24_label_A'><input type='radio' name='q24' value='A'> <strong>A.</strong> Giữ vững sự lãnh đạo trực tiếp, tuyệt đối về mọi mặt của Đảng.</label>
+<label id='q24_label_B'><input type='radio' name='q24' value='B'> <strong>B.</strong> Giữ vững môi trường hòa bình, ổn định để phát triển kinh tế - xã hội.</label>
+<label id='q24_label_C'><input type='radio' name='q24' value='C'> <strong>C.</strong> Chỉ chú trọng xây dựng sức mạnh của đất nước về văn hóa - xã hội.</label>
+<label id='q24_label_D'><input type='radio' name='q24' value='D'> <strong>D.</strong> Kết hợp chặt chẽ hai nhiệm vụ chiến lược xây dựng và bảo vệ Tổ quốc.</label>
+<input type='hidden' id='q24_correct' value='C'>
+</div></div>
+<div class='q' id='q25'>
+<div><strong>Câu 25.</strong> Bất kì thế lực nào có âm mưu và hành động chống phá mục tiêu của Việt Nam trong sự nghiệp xây dựng và bảo vệ Tổ quốc đều là</div>
+<div class='options'>
+<label id='q25_label_A'><input type='radio' name='q25' value='A'> <strong>A.</strong> Đối tác.</label>
+<label id='q25_label_B'><input type='radio' name='q25' value='B'> <strong>B.</strong> Đối tượng.</label>
+<label id='q25_label_C'><input type='radio' name='q25' value='C'> <strong>C.</strong> Đồng đội.</label>
+<label id='q25_label_D'><input type='radio' name='q25' value='D'> <strong>D.</strong> Đồng minh.</label>
+<input type='hidden' id='q25_correct' value='B'>
+</div></div>
+<div class='q' id='q26'>
+<div><strong>Câu 26.</strong> Những đối tượng nào sau đây được quyền đăng kí nghĩa vụ quân sự?</div>
+<div class='options'>
+<label id='q26_label_A'><input type='radio' name='q26' value='A'> <strong>A.</strong> Công dân nam từ đủ 17 tuổi và công dân nữ đủ 18 tuổi trở lên.</label>
+<label id='q26_label_B'><input type='radio' name='q26' value='B'> <strong>B.</strong> Người bị tước quyền phục vụ trong lực lượng vũ trang nhân dân.</label>
+<label id='q26_label_C'><input type='radio' name='q26' value='C'> <strong>C.</strong> Công dân đang chấp hành hình phạt tù, cải tạo không giam giữ.</label>
+<label id='q26_label_D'><input type='radio' name='q26' value='D'> <strong>D.</strong> Người đang bị áp dụng biện pháp giáo dục tại xã, phường, thị trấn.</label>
+<input type='hidden' id='q26_correct' value='A'>
+</div></div>
+<div class='q' id='q27'>
+<div><strong>Câu 27.</strong> Ban Chỉ huy quân sự cấp xã chuyển Lệnh gọi đăng kí nghĩa vụ quân sự đến công dân cư trú tại địa phương trước thời hạn đăng kí nghĩa vụ quân sự bao nhiêu ngày?</div>
+<div class='options'>
+<label id='q27_label_A'><input type='radio' name='q27' value='A'> <strong>A.</strong> 8 ngày.</label>
+<label id='q27_label_B'><input type='radio' name='q27' value='B'> <strong>B.</strong> 9 ngày.</label>
+<label id='q27_label_C'><input type='radio' name='q27' value='C'> <strong>C.</strong> 10 ngày.</label>
+<label id='q27_label_D'><input type='radio' name='q27' value='D'> <strong>D.</strong> 11 ngày.</label>
+<input type='hidden' id='q27_correct' value='C'>
+</div></div>
+<div class='q' id='q28'>
+<div><strong>Câu 28.</strong> Câu 28. Hằng năm, gọi công dân nhập ngũ một lần vào thời gian nào?</div>
+<div class='options'>
+<label id='q28_label_A'><input type='radio' name='q28' value='A'> <strong>A.</strong> Phát huy cao nhất sức mạnh của dân tộc kết hợp với sức mạnh của thời đại.</label>
+<label id='q28_label_B'><input type='radio' name='q28' value='B'> <strong>B.</strong> Bảo vệ vững chắc độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ của Tổ quốc.</label>
+<label id='q28_label_C'><input type='radio' name='q28' value='C'> <strong>C.</strong> Quán triệt đường lối độc lập, tự chủ; đồng thời chủ động tích cực hội nhập quốc tế.</label>
+<label id='q28_label_D'><input type='radio' name='q28' value='D'> <strong>D.</strong> Luôn nhất quán và kiên định mục tiêu độc lập dân tộc gắn liền với chủ nghĩa xã hội.</label>
+<input type='hidden' id='q28_correct' value='B'>
+</div></div>
+<div class='q' id='q29'>
+<div><strong>Câu 29.</strong> Câu 31: Luật Biển Việt Nam năm 2012 bao gồm</div>
+<div class='options'>
+<label id='q29_label_A'><input type='radio' name='q29' value='A'> <strong>A.</strong> 320 điều và 9 phụ lục.</label>
+<label id='q29_label_B'><input type='radio' name='q29' value='B'> <strong>B.</strong> 7 chương với 55 điều.</label>
+<label id='q29_label_C'><input type='radio' name='q29' value='C'> <strong>C.</strong> 9 chương với 62 điều.</label>
+<label id='q29_label_D'><input type='radio' name='q29' value='D'> <strong>D.</strong> 36 điều và 8 phụ lục</label>
+<input type='hidden' id='q29_correct' value='B'>
+</div></div>
+<div class='q' id='q30'>
+<div><strong>Câu 30.</strong> Câu 32: Hành vi nào dưới đây bị nghiêm cấm trong bảo vệ biên giới quốc gia của Việt Nam?</div>
+<div class='options'>
+<label id='q30_label_A'><input type='radio' name='q30' value='A'> <strong>A.</strong> Phá hoại an ninh</label>
+<label id='q30_label_B'><input type='radio' name='q30' value='B'> <strong>B.</strong> Bảo vệ môi trường, tài nguyên thiên nhiên và lợi ích quốc gia.</label>
+<label id='q30_label_C'><input type='radio' name='q30' value='C'> <strong>C.</strong> Vận chuyển qua biên giới hàng hóa mà nhà nước không cấm.</label>
+<label id='q30_label_D'><input type='radio' name='q30' value='D'> <strong>D.</strong> Tố giác những hành vi gây hư hại, làm xê dịch mốc quốc giới.</label>
+<input type='hidden' id='q30_correct' value='A'>
+</div></div>
+<div class='q' id='q31'>
+<div><strong>Câu 31.</strong> Câu 33: Hành vi gian dối làm sai lệch kết quả phân loại sức khỏe của mình nhằm trốn tránh nghĩa vụ quân sự sẽ bị xử phạt bằng hình thức nào sau đây?</div>
+<div class='options'>
+<label id='q31_label_A'><input type='radio' name='q31' value='A'> <strong>A.</strong> Cải tạo không giam giữ.</label>
+<label id='q31_label_B'><input type='radio' name='q31' value='B'> <strong>B.</strong> Tù không thời hạn.</label>
+<label id='q31_label_C'><input type='radio' name='q31' value='C'> <strong>C.</strong> Tù có thời hạn.</label>
+<label id='q31_label_D'><input type='radio' name='q31' value='D'> <strong>D.</strong> Phạt tiền.</label>
+<input type='hidden' id='q31_correct' value='D'>
+</div></div>
+<div class='q' id='q32'>
+<div><strong>Câu 32.</strong> Câu 34:Vùng biển tiếp liền và nằm ngoài lãnh hải Việt Nam, hợp với lãnh hải thành một vùng biển có chiều rộng 200 hải lí tính từ đường cơ sở, được gọi là</div>
+<div class='options'>
+<label id='q32_label_A'><input type='radio' name='q32' value='A'> <strong>A.</strong> nội thủy.</label>
+<label id='q32_label_B'><input type='radio' name='q32' value='B'> <strong>B.</strong> vùng tiếp giáp lãnh hải.</label>
+<label id='q32_label_C'><input type='radio' name='q32' value='C'> <strong>C.</strong> vùng đặc quyền kinh tế.</label>
+<label id='q32_label_D'><input type='radio' name='q32' value='D'> <strong>D.</strong> thềm lục địa.</label>
+<input type='hidden' id='q32_correct' value='C'>
+</div></div>
+<div class='q' id='q33'>
+<div><strong>Câu 33.</strong> Câu 35. Người nào có chức trách quyết định về:độ tuổi tuyển chọn và ngành nghề cần thiết để tuyển chọn công dân nữ thực hiện nghĩa vụ tham gia Công an nhân dân?</div>
+<div class='options'>
+<label id='q33_label_A'><input type='radio' name='q33' value='A'> <strong>A.</strong> Bộ trưởng Bộ Quốc phòng.</label>
+<label id='q33_label_B'><input type='radio' name='q33' value='B'> <strong>B.</strong> Bộ trưởng Bộ Công an.</label>
+<label id='q33_label_C'><input type='radio' name='q33' value='C'> <strong>C.</strong> Thủ tướng Chính phủ.</label>
+<label id='q33_label_D'><input type='radio' name='q33' value='D'> <strong>D.</strong> Chủ tịch nước.</label>
+<input type='hidden' id='q33_correct' value='A'>
+</div></div>
+<div class='q' id='q34'>
+<div><strong>Câu 34.</strong> Câu 36: Ranh giới ngoài thềm lục địa cách đường cơ sở không quá</div>
+<div class='options'>
+<label id='q34_label_A'><input type='radio' name='q34' value='A'> <strong>A.</strong> 350 hải lí.</label>
+<label id='q34_label_B'><input type='radio' name='q34' value='B'> <strong>B.</strong> 200 hải lí.</label>
+<label id='q34_label_C'><input type='radio' name='q34' value='C'> <strong>C.</strong> 12 hải lí.</label>
+<label id='q34_label_D'><input type='radio' name='q34' value='D'> <strong>D.</strong> 10 hải lí.</label>
+<input type='hidden' id='q34_correct' value='A'>
+</div></div>
+<div class='q' id='q35'>
+<div><strong>Câu 35.</strong> Câu 37: Nguyên nhân chủ yếu gây ô nhiễm môi trường, suy thoái môi trường hay xảy ra sự cố môi trường là do</div>
+<div class='options'>
+<label id='q35_label_A'><input type='radio' name='q35' value='A'> <strong>A.</strong> bão, lũ lụt,…</label>
+<label id='q35_label_B'><input type='radio' name='q35' value='B'> <strong>B.</strong> núi lửa phun trào.</label>
+<label id='q35_label_C'><input type='radio' name='q35' value='C'> <strong>C.</strong> các nguyên nhân từ tự nhiên.</label>
+<label id='q35_label_D'><input type='radio' name='q35' value='D'> <strong>D.</strong> các hoạt động của con người.</label>
+<input type='hidden' id='q35_correct' value='D'>
+</div></div>
+<div class='q' id='q36'>
+<div><strong>Câu 36.</strong> Câu 38: Nội dung nào sau đây không phản ánh đúng quan điểm chỉ đạo của Đảng về Chiến lược bảo vệ Tổ quốc Việt Nam xã hội chủ nghĩa trong tình hình mới?</div>
+<div class='options'>
+<label id='q36_label_A'><input type='radio' name='q36' value='A'> <strong>A.</strong> Giữ vững sự lãnh đạo trực tiếp, tuyệt đối về mọi mặt của Đảng.</label>
+<label id='q36_label_B'><input type='radio' name='q36' value='B'> <strong>B.</strong> Giữ vững môi trường hòa bình, ổn định để phát triển kinh tế - xã hội.</label>
+<label id='q36_label_C'><input type='radio' name='q36' value='C'> <strong>C.</strong> Chỉ chú trọng xây dựng sức mạnh của đất nước về văn hóa - xã hội.</label>
+<label id='q36_label_D'><input type='radio' name='q36' value='D'> <strong>D.</strong> Kết hợp chặt chẽ hai nhiệm vụ chiến lược xây dựng và bảo vệ Tổ quốc.</label>
+<input type='hidden' id='q36_correct' value='C'>
+</div></div>
+<div class='q' id='q37'>
+<div><strong>Câu 37.</strong> Câu 39: Bất kì thế lực nào có âm mưu và hành động chống phá mục tiêu của Việt Nam trong sự nghiệp xây dựng và bảo vệ Tổ quốc đều là:</div>
+<div class='options'>
+<label id='q37_label_A'><input type='radio' name='q37' value='A'> <strong>A.</strong> đối tác.</label>
+<label id='q37_label_B'><input type='radio' name='q37' value='B'> <strong>B.</strong> đối tượng.</label>
+<label id='q37_label_C'><input type='radio' name='q37' value='C'> <strong>C.</strong> đồng đội.</label>
+<label id='q37_label_D'><input type='radio' name='q37' value='D'> <strong>D.</strong> đồng minh.</label>
+<input type='hidden' id='q37_correct' value='B'>
+</div></div>
+<div class='q' id='q38'>
+<div><strong>Câu 38.</strong> Câu 40:  Những đối tượng nào sau đây được quyền đăng kí nghĩa vụ quân sự?</div>
+<div class='options'>
+<label id='q38_label_A'><input type='radio' name='q38' value='A'> <strong>A.</strong> Công dân nam từ đủ 17 tuổi và công dân nữ đủ 18 tuổi trở lên.</label>
+<label id='q38_label_B'><input type='radio' name='q38' value='B'> <strong>B.</strong> Người bị tước quyền phục vụ trong lực lượng vũ trang nhân dân.</label>
+<label id='q38_label_C'><input type='radio' name='q38' value='C'> <strong>C.</strong> Công dân đang chấp hành hình phạt tù, cải tạo không giam giữ.</label>
+<label id='q38_label_D'><input type='radio' name='q38' value='D'> <strong>D.</strong> Người đang bị áp dụng biện pháp giáo dục tại xã, phường, thị trấn.</label>
+<input type='hidden' id='q38_correct' value='A'>
+</div></div>
+<div class='q' id='q39'>
+<div><strong>Câu 39.</strong> Câu 41: Ban Chỉ huy quân sự cấp xã chuyển Lệnh gọi đăng kí nghĩa vụ quân sự đến công dân cư trú tại địa phương trước thời hạn đăng kí nghĩa vụ quân sự bao nhiêu ngày?</div>
+<div class='options'>
+<label id='q39_label_A'><input type='radio' name='q39' value='A'> <strong>A.</strong> 8 ngày.</label>
+<label id='q39_label_B'><input type='radio' name='q39' value='B'> <strong>B.</strong> 9 ngày.</label>
+<label id='q39_label_C'><input type='radio' name='q39' value='C'> <strong>C.</strong> 10 ngày.</label>
+<label id='q39_label_D'><input type='radio' name='q39' value='D'> <strong>D.</strong> 11 ngày.</label>
+<input type='hidden' id='q39_correct' value='C'>
+</div></div>
+<div class='q' id='q40'>
+<div><strong>Câu 40.</strong> Câu 42. Hằng năm, gọi công dân nhập ngũ một lần vào thời gian nào?</div>
+<div class='options'>
+<label id='q40_label_A'><input type='radio' name='q40' value='A'> <strong>A.</strong> Tháng 11 hoặc tháng 12.</label>
+<label id='q40_label_B'><input type='radio' name='q40' value='B'> <strong>B.</strong> Tháng 1 hoặc tháng 2.</label>
+<label id='q40_label_C'><input type='radio' name='q40' value='C'> <strong>C.</strong> Tháng 2 hoặc tháng 3.</label>
+<label id='q40_label_D'><input type='radio' name='q40' value='D'> <strong>D.</strong> Tháng 4 hoặc tháng 5.</label>
+<input type='hidden' id='q40_correct' value='C'>
+</div></div>
+<div class='q' id='q41'>
+<div><strong>Câu 41.</strong> Câu 43. Nội dung nào sau đây không phản ánh đúng trách nhiệm của công dân trong thực hiện nghĩa vụ quân sự</div>
+<div class='options'>
+<label id='q41_label_A'><input type='radio' name='q41' value='A'> <strong>A.</strong> Ngăn chặn các hành vi vi phạm quy định về đăng kí nghĩa vụ quân sự.</label>
+<label id='q41_label_B'><input type='radio' name='q41' value='B'> <strong>B.</strong> Có mặt đúng thời gian quy định trong giấy gọi khám, kiểm tra sức khỏe.</label>
+<label id='q41_label_C'><input type='radio' name='q41' value='C'> <strong>C.</strong> Làm sai lệch kết quả phân loại sức khỏe nhằm trốn tránh nghĩa vụ quân sự.</label>
+<label id='q41_label_D'><input type='radio' name='q41' value='D'> <strong>D.</strong> Chấp hành quy định của pháp luật về đăng kí và thực hiện nghĩa vụ quân sự.</label>
+<input type='hidden' id='q41_correct' value='C'>
+</div></div>
+<div class='q' id='q42'>
+<div><strong>Câu 42.</strong> Câu 44: Vùng nội thủy là vùng nước.... ?</div>
+<div class='options'>
+<label id='q42_label_A'><input type='radio' name='q42' value='A'> <strong>A.</strong> Nằm ngoài đường cơ sở.</label>
+<label id='q42_label_B'><input type='radio' name='q42' value='B'> <strong>B.</strong> Nằm trong đường cơ sở .</label>
+<label id='q42_label_C'><input type='radio' name='q42' value='C'> <strong>C.</strong> Nằm trong vùng đặc quyền kinh tế .</label>
+<label id='q42_label_D'><input type='radio' name='q42' value='D'> <strong>D.</strong> Nằm ngoài vùng lãnh hải</label>
+<input type='hidden' id='q42_correct' value='B'>
+</div></div>
+<div class='q' id='q43'>
+<div><strong>Câu 43.</strong> Câu 45: Công dân nam được gọi nhập ngũ khi đủ bao nhiêu tuổi?</div>
+<div class='options'>
+<label id='q43_label_A'><input type='radio' name='q43' value='A'> <strong>A.</strong> 17 tuổi.</label>
+<label id='q43_label_B'><input type='radio' name='q43' value='B'> <strong>B.</strong> Đủ 18 tuổi.</label>
+<label id='q43_label_C'><input type='radio' name='q43' value='C'> <strong>C.</strong> 18 tuổi.</label>
+<label id='q43_label_D'><input type='radio' name='q43' value='D'> <strong>D.</strong> đủ 17 tuổi.</label>
+<input type='hidden' id='q43_correct' value='B'>
+</div></div>
+<div class='q' id='q44'>
+<div><strong>Câu 44.</strong> Câu 46: Hằng năm, công dân thuộc diện gọi nhập ngũ được gọi khám sức khoẻ trong khoảng thời gian nào ?</div>
+<div class='options'>
+<label id='q44_label_A'><input type='radio' name='q44' value='A'> <strong>A.</strong> Từ ngày 01 tháng 12 đến hết ngày 31 tháng 12.</label>
+<label id='q44_label_B'><input type='radio' name='q44' value='B'> <strong>B.</strong> Từ ngày 01 tháng 11 đến hết ngày 31 tháng 12.</label>
+<label id='q44_label_C'><input type='radio' name='q44' value='C'> <strong>C.</strong> Từ ngày 01 tháng 10 đến hết ngày 30 tháng 11</label>
+<label id='q44_label_D'><input type='radio' name='q44' value='D'> <strong>D.</strong> Từ ngày 01 tháng 11 đến hết ngày 30 tháng 11.</label>
+<input type='hidden' id='q44_correct' value='A'>
+</div></div>
+<div class='q' id='q45'>
+<div><strong>Câu 45.</strong> Câu 47: Hằng năm, Chỉ huy trưởng Ban chỉ huy quân sự cấp huyện ra lệnh gọi công dân đăng kí nghĩa vụ quân sự lần đầu vào?</div>
+<div class='options'>
+<label id='q45_label_A'><input type='radio' name='q45' value='A'> <strong>A.</strong> Tháng Ba.</label>
+<label id='q45_label_B'><input type='radio' name='q45' value='B'> <strong>B.</strong> Tháng Năm.</label>
+<label id='q45_label_C'><input type='radio' name='q45' value='C'> <strong>C.</strong> Tháng Tư.</label>
+<label id='q45_label_D'><input type='radio' name='q45' value='D'> <strong>D.</strong> Tháng Hai.</label>
+<input type='hidden' id='q45_correct' value='C'>
+</div></div>
+<div class='q' id='q46'>
+<div><strong>Câu 46.</strong> Câu 48: Việc sơ tuyển về chiều cao, cân nặng, hình thể của công dân là đối tượng tuyển chọn thực hiện nghĩa vụ tham Gia Công an nhân dân được tổ chức bởi ?</div>
+<div class='options'>
+<label id='q46_label_A'><input type='radio' name='q46' value='A'> <strong>A.</strong> Trạm y tế xã.</label>
+<label id='q46_label_B'><input type='radio' name='q46' value='B'> <strong>B.</strong> Công an cấp huyện.</label>
+<label id='q46_label_C'><input type='radio' name='q46' value='C'> <strong>C.</strong> Công an cấp xã.</label>
+<label id='q46_label_D'><input type='radio' name='q46' value='D'> <strong>D.</strong> Trung tâm y tế huyện có phòng khám đa khoa.</label>
+<input type='hidden' id='q46_correct' value='B'>
+</div></div>
+<div class='q' id='q47'>
+<div><strong>Câu 47.</strong> Câu 49: Hành vi nào sau đây là tệ nạn mê tín dị đoan?</div>
+<div class='options'>
+<label id='q47_label_A'><input type='radio' name='q47' value='A'> <strong>A.</strong> Bói toán</label>
+<label id='q47_label_B'><input type='radio' name='q47' value='B'> <strong>B.</strong> Cúng ông Công ông Táo</label>
+<label id='q47_label_C'><input type='radio' name='q47' value='C'> <strong>C.</strong> Tổ chức hội làng</label>
+<label id='q47_label_D'><input type='radio' name='q47' value='D'> <strong>D.</strong> Cúng giỗ tổ tiên</label>
+<input type='hidden' id='q47_correct' value='A'>
+</div></div>
+<div class='q' id='q48'>
+<div><strong>Câu 48.</strong> Câu 50: Cách thức hoạt động nào sau đây không phải là cách thức hoạt động phổ biến của tội phạm?</div>
+<div class='options'>
+<label id='q48_label_A'><input type='radio' name='q48' value='A'> <strong>A.</strong> Lưu động trên phạm vi một hoặc nhiều tỉnh, thành phố</label>
+<label id='q48_label_B'><input type='radio' name='q48' value='B'> <strong>B.</strong> Hoạt động công khai, cho nhiều người biết, không giấu giếm</label>
+<label id='q48_label_C'><input type='radio' name='q48' value='C'> <strong>C.</strong> Câu kết thành các băng nhóm, tổ chức. Sử dụng công nghệ cao</label>
+<label id='q48_label_D'><input type='radio' name='q48' value='D'> <strong>D.</strong> Sử dụng thủ đoạn giả mạo, giả danh, gian dối. Sử dụng vũ khí, công cụ, phương tiện</label>
+<input type='hidden' id='q48_correct' value='B'>
+</div></div>
+<div class='q' id='q49'>
+<div><strong>Câu 49.</strong> Câu 51: Tệ nạn mại dâm là ?</div>
+<div class='options'>
+<label id='q49_label_A'><input type='radio' name='q49' value='A'> <strong>A.</strong> các hành vi mua dâm, bán dâm, chứa mại dâm và môi giới mại dâm.</label>
+<label id='q49_label_B'><input type='radio' name='q49' value='B'> <strong>B.</strong> các hành vi mua dâm, bán dâm và các hành vi khác liên động mại dâm theo quy định của pháp luật.</label>
+<label id='q49_label_C'><input type='radio' name='q49' value='C'> <strong>C.</strong> Các hành vi mua dâm, bán dâm, chứa mại dâm, môi giới mại dâm và cưỡng bức mại dâm.</label>
+<label id='q49_label_D'><input type='radio' name='q49' value='D'> <strong>D.</strong> Các hành vi mua dâm, bán dâm và các hành vi khác có liên quan đến mua dâm, bán dâm.</label>
+<input type='hidden' id='q49_correct' value='D'>
+</div></div>
+<div class='q' id='q50'>
+<div><strong>Câu 50.</strong> Câu 52. Nội dung nào sau đây không phản ánh đúng trách nhiệm của học sinh trong việc bảo vệ môi trường?</div>
+<div class='options'>
+<label id='q50_label_A'><input type='radio' name='q50' value='A'> <strong>A.</strong> Tích cực tham gia vào các hoạt động bảo vệ môi trường.</label>
+<label id='q50_label_B'><input type='radio' name='q50' value='B'> <strong>B.</strong> Vận động người thân thực hiện các biện pháp bảo vệ môi trường.</label>
+<label id='q50_label_C'><input type='radio' name='q50' value='C'> <strong>C.</strong> Sử dụng tiết kiệm, hiệu quả các nguồn tài nguyên (đất, nước, năng lượng,…).</label>
+<label id='q50_label_D'><input type='radio' name='q50' value='D'> <strong>D.</strong> Ban hành các chủ trương, chính sách, văn bản pháp luật về bảo vệ môi trường.</label>
+<input type='hidden' id='q50_correct' value='D'>
+</div></div>
+<div class='q' id='q51'>
+<div><strong>Câu 51.</strong> Câu 53. Để bảo vệ môi trường nước, chúng ta không nên thực hiện hành động nào sau đây?</div>
+<div class='options'>
+<label id='q51_label_A'><input type='radio' name='q51' value='A'> <strong>A.</strong> Kiểm soát các nguồn chất thải vào môi trường nước.</label>
+<label id='q51_label_B'><input type='radio' name='q51' value='B'> <strong>B.</strong> Xả nước thải chưa qua xử lí kĩ thuật ra sông, biển.</label>
+<label id='q51_label_C'><input type='radio' name='q51' value='C'> <strong>C.</strong> Nâng cao ý thức trách nhiệm của cộng đồng dân cư.</label>
+<label id='q51_label_D'><input type='radio' name='q51' value='D'> <strong>D.</strong> Cải tạo và phục hồi môi trường nước bị ô nhiễm.</label>
+<input type='hidden' id='q51_correct' value='B'>
+</div></div>
+<div class='q' id='q52'>
+<div><strong>Câu 52.</strong> Câu 54. Công ước của Liên hợp quốc về Luật Biển năm 1982 bao gồm</div>
+<div class='options'>
+<label id='q52_label_A'><input type='radio' name='q52' value='A'> <strong>A.</strong> 320 điều và 9 phụ lục.</label>
+<label id='q52_label_B'><input type='radio' name='q52' value='B'> <strong>B.</strong> 7 chương với 55 điều.</label>
+<label id='q52_label_C'><input type='radio' name='q52' value='C'> <strong>C.</strong> 9 chương với 62 điều.</label>
+<label id='q52_label_D'><input type='radio' name='q52' value='D'> <strong>D.</strong> 36 điều và 8 phụ lục.</label>
+<input type='hidden' id='q52_correct' value='A'>
+</div></div>
+<div class='q' id='q53'>
+<div><strong>Câu 53.</strong> Câu 55. Trong bảo vệ môi trường, pháp luật Việt Nam nghiêm cấm thực hiện hành vi nào sau đây?</div>
+<div class='options'>
+<label id='q53_label_A'><input type='radio' name='q53' value='A'> <strong>A.</strong> Xả nước thải, khí thải chưa được xử lí kĩ thuật ra môi trường.</label>
+<label id='q53_label_B'><input type='radio' name='q53' value='B'> <strong>B.</strong> Chôn, lấp, đổ chất thải rắn, chất thải nguy hại đúng quy định.</label>
+<label id='q53_label_C'><input type='radio' name='q53' value='C'> <strong>C.</strong> Khai thác và sử dụng tiết kiệm, hiệu quả các nguồn tài nguyên.</label>
+<label id='q53_label_D'><input type='radio' name='q53' value='D'> <strong>D.</strong> Phát hiện và tố giác các vi phạm pháp luật về bảo vệ môi trường.</label>
+<input type='hidden' id='q53_correct' value='A'>
+</div></div>
+<div class='q' id='q54'>
+<div><strong>Câu 54.</strong> Câu 56. Trong dịp Tết Nguyên đán, P rủ mấy bạn đến nhà đánh tú lơ khơ ăn tiền. Nếu nhận được lời mời của P, em nên lựa chọn cách ứng xử nào sau đây?</div>
+<div class='options'>
+<label id='q54_label_A'><input type='radio' name='q54' value='A'> <strong>A.</strong> Từ chối và khuyên P không nên thực hiện hành vi đó.</label>
+<label id='q54_label_B'><input type='radio' name='q54' value='B'> <strong>B.</strong> Đồng ý và rủ thêm các bạn khác cùng tham gia cho vui.</label>
+<label id='q54_label_C'><input type='radio' name='q54' value='C'> <strong>C.</strong> Lập tức đồng ý đến nhà P chơi đánh bài ăn tiền.</label>
+<label id='q54_label_D'><input type='radio' name='q54' value='D'> <strong>D.</strong> Từ chối nhưng vẫn đến nhà P để xem các bạn chơi.</label>
+<input type='hidden' id='q54_correct' value='A'>
+</div></div>
+</form>
+<div style='text-align:center'>
+  <button class='btn' onclick='grade()'>Chấm điểm</button>
+  <button class='btn' style='background:#6c757d' onclick='resetQuiz()'>Làm lại</button>
+</div>
+
+
+<div class='author' style='margin-top:8px;font-size:90%;color:#666;text-align:center'>
+© Lã Mạnh Dương - Đề cương GDQP
+</div>
+
+<div id='result'></div>
+<div class='footer'>© Đề cương GDQP - Bản luyện trắc nghiệm</div>
+
+<script>
+function grade(){
+  const total = 54;
+  let score = 0;
+  for(let i=1;i<=total;i++){
+    const correct = document.getElementById('q'+i+'_correct');
+    if(!correct) continue;
+    const correctAnswer = correct.value;
+    const radios = document.getElementsByName('q'+i);
+    let selected = null;
+    for(const r of radios){ if(r.checked) selected = r.value; }
+
+    ['A','B','C','D'].forEach(opt=>{
+      const lbl = document.getElementById('q'+i+'_label_'+opt);
+      if(lbl){ lbl.classList.remove('correct'); lbl.classList.remove('wrong'); }
+    });
+
+    if(selected){
+      if(selected === correctAnswer){
+        score++;
+        const lbl = document.getElementById('q'+i+'_label_'+selected);
+        if(lbl) lbl.classList.add('correct');
+      } else {
+        const lblSel = document.getElementById('q'+i+'_label_'+selected);
+        if(lblSel) lblSel.classList.add('wrong');
+        const lblCor = document.getElementById('q'+i+'_label_'+correctAnswer);
+        if(lblCor) lblCor.classList.add('correct');
+      }
+    }
+  }
+  document.getElementById('result').innerHTML = 'Kết quả: ' + score + ' / ' + total + ' câu đúng';
+  window.scrollTo(0, document.body.scrollHeight);
+}
+
+function resetQuiz(){
+  document.getElementById('quiz').reset();
+  for(let i=1;i<=54;i++){
+    ['A','B','C','D'].forEach(opt=>{
+      const lbl = document.getElementById('q'+i+'_label_'+opt);
+      if(lbl){ lbl.classList.remove('correct'); lbl.classList.remove('wrong'); }
+    });
+  }
+  document.getElementById('result').innerHTML = '';
+}
+</script>
+</body>
+</html>
